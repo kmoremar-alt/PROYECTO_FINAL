@@ -1,0 +1,9 @@
+Group Id: misistema.com
+Package: misistema.com.skynet
+nombre del proyecto: SistemasSkyNet
+
+servidor
+usuario SkyNet
+contraseña: sky1234
+
+
